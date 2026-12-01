@@ -1,0 +1,701 @@
+age,credit_amount,loan_duration_months,employment_status,checking_account,savings_status,housing,existing_credits,loan_purpose,employment_duration,credit_history,credit_risk
+24,10650,62,Full-time,Moderate,Moderate,Rent,3,Business,<1 year,Good,Good
+63,12515,20,Part-time,Low,Moderate,Own,1,Business,<1 year,Fair,Bad
+56,3770,24,Part-time,High,Moderate,Rent,1,Business,1-3 years,Fair,Good
+44,3840,25,Part-time,High,High,Rent,4,Education,3-5 years,Excellent,Good
+43,3022,16,Full-time,Moderate,Moderate,Rent,4,Personal,<1 year,Good,Good
+67,11516,14,Full-time,Moderate,Moderate,Rent,1,Education,<1 year,Good,Good
+23,653,27,Self-employed,Low,Moderate,Rent,1,Personal,1-3 years,Excellent,Good
+58,11662,63,Part-time,High,Low,Rent,3,Education,3-5 years,Poor,Bad
+30,9780,4,Full-time,High,Low,Other,1,Business,1-3 years,Good,Good
+24,9586,23,Full-time,High,Moderate,Rent,3,Home improvement,1-3 years,Fair,Bad
+49,13745,8,Self-employed,Moderate,High,Other,4,Education,<1 year,Poor,Bad
+74,10691,42,Full-time,Low,Moderate,Other,4,Education,3-5 years,Fair,Bad
+60,14691,21,Part-time,Low,Low,Rent,1,Education,5+ years,Fair,Bad
+62,15396,57,Full-time,Low,Moderate,Own,1,Personal,5+ years,Excellent,Good
+59,18442,43,Full-time,Low,Low,Own,3,Car,3-5 years,Fair,Bad
+63,16085,57,Self-employed,Low,Moderate,Own,1,Business,3-5 years,Good,Bad
+48,10595,47,Full-time,High,High,Rent,3,Home improvement,1-3 years,Good,Good
+26,10096,33,Full-time,Low,Moderate,Rent,2,Home improvement,<1 year,Good,Bad
+66,5096,62,Unemployed,Low,Moderate,Rent,3,Business,1-3 years,Excellent,Bad
+44,12192,36,Full-time,High,Low,Own,1,Car,3-5 years,Fair,Good
+47,3213,68,Self-employed,Moderate,Moderate,Other,4,Car,3-5 years,Fair,Good
+40,18659,71,Full-time,High,High,Own,3,Business,5+ years,Fair,Bad
+29,16978,44,Full-time,Moderate,Moderate,Own,1,Personal,5+ years,Fair,Good
+71,2834,49,Self-employed,High,Moderate,Other,2,Car,<1 year,Excellent,Good
+63,15826,21,Self-employed,Moderate,Low,Own,1,Personal,<1 year,Fair,Bad
+55,2783,59,Full-time,Moderate,Low,Rent,2,Home improvement,1-3 years,Fair,Good
+41,14563,49,Full-time,Moderate,Low,Own,2,Car,5+ years,Fair,Bad
+65,2210,65,Full-time,Moderate,Low,Rent,1,Education,5+ years,Good,Good
+50,10019,22,Full-time,Moderate,Low,Rent,3,Education,<1 year,Good,Good
+44,13328,57,Full-time,Moderate,High,Own,3,Personal,<1 year,Fair,Bad
+44,14711,35,Part-time,Low,Moderate,Other,1,Business,3-5 years,Good,Good
+31,8662,16,Self-employed,High,Low,Rent,1,Education,3-5 years,Good,Good
+24,18471,15,Self-employed,Low,Low,Own,1,Education,5+ years,Good,Good
+50,15599,42,Self-employed,Low,Low,Rent,3,Business,5+ years,Fair,Bad
+69,4561,25,Self-employed,Low,High,Rent,2,Car,<1 year,Good,Good
+22,13589,10,Full-time,High,Low,Rent,1,Education,<1 year,Fair,Bad
+67,14745,33,Full-time,Moderate,Moderate,Own,1,Car,3-5 years,Fair,Good
+66,7005,48,Full-time,Moderate,High,Own,4,Home improvement,3-5 years,Good,Good
+34,14895,25,Full-time,High,Low,Rent,2,Home improvement,5+ years,Good,Good
+55,18018,68,Full-time,Low,Moderate,Rent,3,Business,3-5 years,Fair,Bad
+28,16433,57,Part-time,High,High,Rent,2,Car,3-5 years,Good,Good
+62,15369,38,Full-time,Low,Moderate,Rent,1,Education,1-3 years,Poor,Bad
+58,12872,67,Full-time,Low,Low,Own,2,Personal,<1 year,Good,Bad
+39,5775,33,Part-time,Moderate,High,Own,1,Education,5+ years,Excellent,Good
+22,16006,13,Full-time,High,High,Own,3,Car,5+ years,Good,Good
+74,7601,6,Full-time,Low,Moderate,Rent,2,Car,<1 year,Good,Good
+44,10877,67,Part-time,Moderate,Moderate,Own,2,Personal,3-5 years,Good,Good
+69,6631,69,Self-employed,Low,Low,Rent,1,Car,1-3 years,Good,Good
+57,6603,54,Self-employed,Moderate,High,Rent,4,Business,1-3 years,Good,Good
+63,3573,11,Part-time,Moderate,Moderate,Other,1,Personal,5+ years,Good,Good
+62,19245,23,Unemployed,Moderate,Low,Own,3,Home improvement,5+ years,Fair,Bad
+30,3381,6,Full-time,Moderate,Moderate,Other,4,Business,<1 year,Good,Good
+39,2182,7,Full-time,Low,High,Other,3,Education,1-3 years,Fair,Good
+45,18754,20,Self-employed,Moderate,High,Own,3,Car,5+ years,Excellent,Good
+47,11322,42,Part-time,Moderate,Low,Other,4,Car,5+ years,Fair,Bad
+21,9039,8,Full-time,Moderate,Low,Rent,1,Personal,<1 year,Fair,Bad
+50,14881,70,Unemployed,Low,High,Rent,4,Car,5+ years,Good,Bad
+27,7974,34,Full-time,Moderate,High,Rent,3,Car,1-3 years,Fair,Good
+61,2994,21,Self-employed,Moderate,Moderate,Rent,2,Personal,3-5 years,Fair,Good
+57,14728,39,Part-time,Low,Moderate,Rent,2,Business,<1 year,Good,Bad
+71,3931,57,Part-time,Low,Moderate,Rent,3,Education,3-5 years,Fair,Bad
+61,11283,25,Full-time,Moderate,Moderate,Own,4,Home improvement,3-5 years,Fair,Good
+39,19006,7,Full-time,Moderate,Low,Own,3,Business,3-5 years,Good,Good
+74,18754,7,Self-employed,Low,Low,Own,1,Personal,5+ years,Fair,Bad
+42,7535,61,Self-employed,High,Low,Rent,2,Business,5+ years,Fair,Good
+37,15715,11,Unemployed,Moderate,High,Own,3,Home improvement,5+ years,Poor,Bad
+70,12447,47,Part-time,High,Low,Rent,2,Personal,3-5 years,Fair,Bad
+40,9847,30,Full-time,Moderate,Low,Rent,4,Business,5+ years,Fair,Good
+23,3228,56,Part-time,Moderate,Moderate,Rent,3,Education,3-5 years,Poor,Bad
+45,7839,8,Self-employed,Moderate,Low,Rent,1,Personal,3-5 years,Good,Good
+64,13212,65,Full-time,High,Low,Rent,3,Education,3-5 years,Good,Bad
+29,19739,51,Unemployed,Moderate,Moderate,Own,1,Car,5+ years,Poor,Bad
+45,595,34,Self-employed,Moderate,Low,Own,2,Business,<1 year,Fair,Good
+26,14496,18,Part-time,Moderate,Moderate,Own,2,Personal,3-5 years,Excellent,Good
+58,17003,70,Full-time,Moderate,High,Rent,4,Car,1-3 years,Good,Bad
+46,19048,24,Full-time,Low,Low,Own,4,Personal,5+ years,Fair,Bad
+37,8764,37,Full-time,Moderate,High,Own,2,Personal,<1 year,Fair,Good
+31,2810,30,Full-time,Moderate,High,Rent,3,Personal,3-5 years,Fair,Bad
+51,5783,19,Full-time,High,High,Own,3,Business,<1 year,Good,Good
+57,17085,32,Self-employed,Moderate,Moderate,Own,3,Education,5+ years,Excellent,Good
+72,17619,14,Self-employed,Moderate,Moderate,Own,3,Business,5+ years,Excellent,Good
+43,12922,4,Full-time,High,Moderate,Rent,4,Car,<1 year,Fair,Good
+28,2893,23,Unemployed,Moderate,Moderate,Own,4,Personal,5+ years,Fair,Bad
+66,2877,11,Full-time,Low,Low,Rent,4,Home improvement,1-3 years,Fair,Bad
+54,9824,32,Self-employed,Low,High,Rent,1,Business,5+ years,Fair,Bad
+58,11971,62,Full-time,Low,Moderate,Rent,2,Business,3-5 years,Fair,Bad
+24,1131,15,Full-time,Low,High,Other,2,Home improvement,<1 year,Good,Good
+36,13878,4,Full-time,Moderate,Low,Rent,3,Business,<1 year,Fair,Bad
+62,11117,11,Unemployed,High,Low,Rent,3,Personal,1-3 years,Excellent,Good
+66,739,38,Full-time,Moderate,Moderate,Rent,3,Personal,<1 year,Poor,Bad
+43,2365,22,Full-time,Low,Moderate,Other,2,Personal,<1 year,Poor,Bad
+64,9359,37,Full-time,Moderate,Moderate,Own,2,Home improvement,5+ years,Good,Good
+66,14590,5,Self-employed,Low,Low,Other,2,Home improvement,5+ years,Good,Bad
+41,16595,26,Self-employed,High,Low,Rent,4,Education,1-3 years,Fair,Bad
+70,8910,31,Full-time,Low,Moderate,Rent,2,Car,<1 year,Good,Bad
+35,6259,33,Full-time,Moderate,Low,Own,1,Business,<1 year,Fair,Good
+32,19382,41,Full-time,Moderate,High,Rent,4,Personal,5+ years,Fair,Bad
+57,9441,57,Full-time,Moderate,Low,Own,1,Car,1-3 years,Fair,Bad
+55,6650,35,Full-time,Moderate,Low,Own,3,Business,<1 year,Fair,Bad
+26,9125,61,Self-employed,High,Low,Own,4,Car,1-3 years,Good,Good
+66,735,40,Part-time,Low,Moderate,Other,2,Business,1-3 years,Fair,Bad
+30,6387,21,Self-employed,High,Moderate,Own,2,Car,3-5 years,Good,Good
+64,10553,19,Unemployed,Moderate,Moderate,Rent,2,Home improvement,1-3 years,Good,Good
+19,18409,25,Part-time,High,High,Own,1,Personal,5+ years,Fair,Good
+64,14895,44,Full-time,High,Low,Rent,1,Home improvement,3-5 years,Poor,Bad
+63,15735,20,Unemployed,High,Moderate,Own,1,Home improvement,5+ years,Fair,Bad
+63,11125,66,Unemployed,Low,Low,Rent,2,Education,1-3 years,Good,Bad
+56,2656,36,Unemployed,Low,Low,Rent,3,Business,3-5 years,Good,Bad
+45,8123,62,Full-time,Low,Moderate,Own,1,Car,1-3 years,Good,Good
+59,19942,50,Full-time,Low,Low,Rent,4,Education,3-5 years,Fair,Bad
+34,1361,26,Unemployed,Moderate,Moderate,Rent,3,Business,3-5 years,Fair,Good
+63,17644,19,Full-time,High,Moderate,Own,1,Home improvement,1-3 years,Good,Good
+50,13847,54,Self-employed,High,Moderate,Rent,4,Car,5+ years,Fair,Bad
+45,6036,26,Part-time,Moderate,Moderate,Own,1,Personal,5+ years,Good,Good
+47,15670,20,Part-time,Moderate,Moderate,Rent,3,Business,5+ years,Fair,Bad
+51,16819,67,Self-employed,High,Low,Rent,2,Personal,<1 year,Fair,Bad
+21,1342,36,Self-employed,High,Low,Rent,3,Business,3-5 years,Good,Good
+26,2575,7,Full-time,Low,Low,Own,4,Business,<1 year,Good,Good
+32,13482,37,Self-employed,Moderate,Moderate,Other,4,Home improvement,<1 year,Good,Good
+25,19982,35,Unemployed,High,High,Rent,2,Personal,5+ years,Fair,Bad
+44,967,62,Full-time,Low,Low,Other,3,Car,<1 year,Excellent,Good
+57,13480,52,Full-time,Moderate,Moderate,Own,4,Business,5+ years,Good,Good
+56,3162,17,Part-time,High,Moderate,Own,3,Car,1-3 years,Excellent,Good
+45,13177,14,Full-time,High,High,Own,4,Business,1-3 years,Good,Good
+67,12654,45,Full-time,High,Moderate,Own,2,Personal,<1 year,Good,Good
+51,2263,7,Full-time,High,Moderate,Own,2,Personal,3-5 years,Good,Good
+23,13774,25,Full-time,Low,Moderate,Own,3,Education,3-5 years,Fair,Bad
+62,17992,13,Full-time,Moderate,High,Own,4,Education,1-3 years,Fair,Bad
+51,17337,5,Part-time,Moderate,Low,Rent,4,Business,5+ years,Good,Good
+55,1065,66,Part-time,Moderate,High,Rent,3,Education,1-3 years,Poor,Bad
+51,5295,10,Full-time,Moderate,Low,Own,3,Car,3-5 years,Poor,Bad
+50,5196,4,Unemployed,Moderate,High,Rent,3,Education,1-3 years,Good,Good
+24,9339,67,Unemployed,Moderate,Low,Rent,2,Business,3-5 years,Poor,Bad
+50,3288,16,Part-time,Moderate,Low,Rent,2,Business,<1 year,Good,Good
+64,17159,59,Part-time,Moderate,Low,Rent,2,Personal,1-3 years,Good,Bad
+36,15646,6,Self-employed,Moderate,Moderate,Own,4,Business,3-5 years,Fair,Bad
+53,16262,14,Full-time,Low,Low,Own,3,Education,3-5 years,Excellent,Good
+20,4364,11,Self-employed,Low,Low,Own,4,Home improvement,1-3 years,Fair,Bad
+38,784,52,Part-time,High,Moderate,Rent,1,Home improvement,3-5 years,Excellent,Good
+43,18257,46,Full-time,Moderate,Moderate,Own,4,Business,3-5 years,Good,Good
+75,6133,36,Full-time,Low,Moderate,Rent,3,Business,1-3 years,Fair,Bad
+31,13297,20,Full-time,High,High,Own,4,Education,<1 year,Fair,Bad
+34,18234,10,Self-employed,Moderate,Moderate,Own,2,Personal,3-5 years,Fair,Bad
+42,1205,42,Self-employed,Low,Low,Own,2,Personal,5+ years,Fair,Good
+75,606,19,Self-employed,Low,Low,Own,1,Car,5+ years,Fair,Good
+67,605,44,Part-time,Low,High,Other,4,Education,3-5 years,Excellent,Bad
+20,3548,50,Part-time,Moderate,Low,Own,3,Education,5+ years,Fair,Bad
+32,1507,61,Full-time,Low,Moderate,Own,4,Personal,5+ years,Good,Good
+65,16489,37,Full-time,Low,High,Own,1,Car,3-5 years,Fair,Bad
+22,12315,4,Full-time,Low,High,Rent,1,Education,<1 year,Excellent,Good
+67,19610,23,Full-time,Moderate,Moderate,Other,4,Education,3-5 years,Fair,Bad
+35,16128,62,Full-time,Low,Moderate,Rent,1,Business,3-5 years,Fair,Bad
+71,19282,40,Self-employed,High,Moderate,Rent,3,Education,1-3 years,Good,Bad
+35,5151,46,Full-time,Low,Moderate,Other,2,Business,5+ years,Poor,Bad
+43,6112,35,Unemployed,Moderate,Low,Own,4,Home improvement,5+ years,Good,Bad
+56,17063,15,Unemployed,Moderate,Low,Rent,4,Personal,1-3 years,Fair,Bad
+26,5275,64,Full-time,Moderate,Moderate,Rent,4,Car,1-3 years,Good,Good
+50,1616,56,Full-time,Low,Low,Rent,2,Car,<1 year,Good,Bad
+47,13548,71,Part-time,High,Moderate,Own,3,Car,<1 year,Good,Bad
+63,16118,62,Full-time,High,Low,Rent,3,Personal,1-3 years,Poor,Good
+75,19379,23,Full-time,Low,High,Other,4,Home improvement,1-3 years,Fair,Bad
+56,18592,21,Self-employed,Low,High,Other,1,Business,1-3 years,Fair,Bad
+42,2844,20,Full-time,High,Moderate,Own,4,Home improvement,<1 year,Fair,Good
+42,15556,66,Full-time,Moderate,Moderate,Own,2,Business,1-3 years,Fair,Bad
+42,16999,41,Part-time,Low,Low,Rent,1,Education,3-5 years,Excellent,Good
+65,14113,34,Full-time,Low,Moderate,Rent,3,Business,1-3 years,Good,Bad
+37,16486,69,Full-time,Moderate,Low,Own,4,Home improvement,3-5 years,Good,Bad
+28,16840,45,Full-time,Moderate,High,Rent,1,Car,1-3 years,Fair,Good
+38,9207,65,Full-time,Moderate,High,Rent,1,Home improvement,3-5 years,Fair,Good
+20,1282,70,Unemployed,High,High,Rent,4,Business,3-5 years,Good,Bad
+25,9395,9,Unemployed,Moderate,High,Rent,4,Car,5+ years,Fair,Bad
+24,4434,28,Part-time,Low,High,Own,1,Education,<1 year,Fair,Bad
+62,2717,53,Self-employed,Moderate,Low,Own,4,Business,5+ years,Fair,Good
+60,2936,59,Full-time,Moderate,High,Own,4,Education,1-3 years,Good,Good
+58,14098,14,Part-time,Low,Moderate,Own,4,Education,<1 year,Excellent,Bad
+45,10338,25,Self-employed,Low,Moderate,Own,1,Home improvement,3-5 years,Fair,Bad
+59,11026,41,Full-time,Moderate,Moderate,Rent,3,Business,<1 year,Good,Bad
+28,15031,58,Full-time,Moderate,Low,Own,4,Business,<1 year,Fair,Bad
+70,11191,11,Self-employed,Low,Low,Own,4,Home improvement,5+ years,Fair,Bad
+47,12785,44,Unemployed,Moderate,Low,Rent,3,Car,<1 year,Good,Bad
+72,2177,24,Part-time,Moderate,Low,Other,1,Education,3-5 years,Fair,Good
+27,17097,18,Full-time,Moderate,Moderate,Rent,1,Car,<1 year,Good,Good
+47,9251,39,Part-time,High,High,Rent,2,Personal,<1 year,Fair,Bad
+58,3526,32,Full-time,High,Moderate,Rent,1,Car,<1 year,Poor,Good
+47,16359,47,Part-time,Moderate,Moderate,Rent,1,Personal,<1 year,Excellent,Good
+44,14825,25,Unemployed,Low,Moderate,Rent,1,Car,1-3 years,Fair,Bad
+28,1534,59,Part-time,Moderate,Moderate,Own,4,Education,1-3 years,Good,Good
+40,4264,9,Full-time,Moderate,Low,Own,3,Home improvement,<1 year,Fair,Good
+32,807,62,Part-time,Low,High,Rent,3,Personal,1-3 years,Excellent,Good
+36,5779,6,Part-time,Low,Low,Own,4,Car,1-3 years,Fair,Bad
+57,2449,54,Self-employed,Low,Moderate,Rent,2,Education,3-5 years,Fair,Bad
+54,14343,27,Full-time,Moderate,Moderate,Own,2,Personal,5+ years,Good,Good
+53,10689,30,Full-time,Moderate,Moderate,Rent,1,Education,3-5 years,Fair,Good
+39,19613,5,Unemployed,Low,High,Rent,2,Education,5+ years,Fair,Bad
+73,15113,51,Full-time,High,Low,Own,1,Home improvement,<1 year,Excellent,Good
+23,12425,15,Part-time,High,High,Own,3,Car,<1 year,Good,Good
+38,10431,48,Full-time,Low,Moderate,Own,4,Personal,5+ years,Good,Bad
+25,1562,53,Part-time,High,High,Own,3,Personal,1-3 years,Good,Good
+38,1868,61,Self-employed,Low,Moderate,Own,2,Personal,5+ years,Good,Good
+73,12518,52,Self-employed,High,High,Rent,3,Education,1-3 years,Excellent,Good
+39,585,24,Unemployed,High,High,Rent,4,Car,<1 year,Good,Good
+70,1325,54,Unemployed,Low,Moderate,Rent,2,Business,5+ years,Fair,Bad
+47,4773,60,Unemployed,High,High,Rent,2,Education,3-5 years,Poor,Bad
+58,17740,25,Full-time,High,Moderate,Rent,3,Personal,5+ years,Good,Good
+45,9449,12,Part-time,High,Moderate,Own,1,Home improvement,1-3 years,Good,Good
+34,14336,64,Self-employed,High,High,Rent,4,Personal,<1 year,Fair,Bad
+62,8525,14,Full-time,Moderate,Low,Own,2,Home improvement,3-5 years,Fair,Good
+74,3875,44,Self-employed,Low,Moderate,Own,2,Home improvement,<1 year,Fair,Bad
+34,7737,20,Full-time,High,Low,Own,3,Car,3-5 years,Good,Good
+63,2288,12,Self-employed,Moderate,Low,Own,1,Car,1-3 years,Good,Good
+33,15519,56,Unemployed,Moderate,High,Rent,1,Car,5+ years,Fair,Bad
+59,4078,13,Full-time,Moderate,Low,Rent,1,Business,5+ years,Good,Good
+63,7839,49,Full-time,Moderate,Low,Own,2,Education,1-3 years,Good,Good
+44,19610,51,Self-employed,Low,Low,Own,3,Personal,5+ years,Excellent,Bad
+61,12043,8,Full-time,Moderate,Moderate,Rent,1,Car,<1 year,Poor,Bad
+34,9441,15,Full-time,Low,High,Rent,2,Personal,<1 year,Excellent,Good
+23,11088,58,Part-time,Moderate,High,Own,4,Home improvement,5+ years,Good,Good
+24,15789,38,Self-employed,High,Low,Own,4,Car,3-5 years,Good,Good
+44,5462,12,Full-time,Moderate,Moderate,Rent,1,Car,1-3 years,Poor,Bad
+70,12909,71,Full-time,Moderate,Moderate,Own,3,Education,<1 year,Good,Bad
+26,17517,22,Self-employed,Low,Moderate,Other,1,Education,1-3 years,Good,Good
+44,11662,4,Full-time,High,Moderate,Rent,3,Education,3-5 years,Fair,Good
+59,9207,66,Full-time,Moderate,Low,Own,4,Business,5+ years,Fair,Bad
+30,3330,5,Full-time,Moderate,Moderate,Rent,4,Car,5+ years,Good,Good
+60,5341,41,Part-time,Low,Moderate,Own,1,Car,1-3 years,Good,Good
+36,18947,71,Full-time,Low,Moderate,Own,2,Home improvement,1-3 years,Poor,Bad
+65,11054,43,Part-time,Moderate,Moderate,Rent,4,Personal,<1 year,Fair,Bad
+52,6376,43,Unemployed,High,High,Other,4,Education,<1 year,Fair,Bad
+50,8658,30,Self-employed,Moderate,Moderate,Own,2,Personal,1-3 years,Excellent,Good
+29,11771,12,Full-time,Low,Low,Other,1,Education,3-5 years,Excellent,Good
+45,10982,42,Full-time,High,High,Rent,2,Education,<1 year,Fair,Good
+67,14145,65,Full-time,Moderate,High,Own,3,Car,1-3 years,Fair,Good
+20,5521,10,Full-time,High,Low,Other,2,Business,3-5 years,Fair,Good
+62,13160,63,Full-time,Low,Moderate,Own,4,Business,5+ years,Fair,Bad
+47,9132,32,Self-employed,Moderate,Low,Rent,4,Home improvement,5+ years,Excellent,Good
+60,18841,40,Self-employed,High,Moderate,Own,4,Car,1-3 years,Good,Good
+56,3579,15,Full-time,Low,Low,Own,1,Car,1-3 years,Poor,Good
+43,3394,46,Full-time,Moderate,Moderate,Other,4,Business,5+ years,Poor,Bad
+36,9502,16,Full-time,High,Low,Own,4,Car,3-5 years,Fair,Bad
+54,10412,22,Full-time,Low,Moderate,Rent,2,Car,1-3 years,Good,Good
+26,13972,53,Full-time,Low,High,Rent,3,Home improvement,3-5 years,Good,Bad
+52,8378,7,Full-time,Moderate,Low,Own,4,Personal,<1 year,Good,Good
+24,18317,34,Full-time,Moderate,High,Other,4,Business,1-3 years,Fair,Bad
+56,9746,44,Full-time,Low,High,Rent,3,Car,1-3 years,Excellent,Good
+54,3022,12,Full-time,Moderate,High,Own,1,Personal,5+ years,Fair,Good
+23,2824,24,Full-time,High,Low,Other,3,Business,<1 year,Good,Bad
+62,19481,27,Unemployed,Low,High,Rent,3,Home improvement,5+ years,Excellent,Good
+42,3114,49,Part-time,Moderate,Low,Rent,1,Car,1-3 years,Good,Good
+63,18983,70,Full-time,High,Low,Own,4,Business,<1 year,Excellent,Bad
+21,5922,60,Full-time,Moderate,High,Own,1,Car,3-5 years,Fair,Good
+29,2321,16,Part-time,High,Moderate,Rent,4,Home improvement,3-5 years,Good,Good
+47,6441,5,Full-time,Moderate,Moderate,Own,3,Education,<1 year,Poor,Bad
+29,12486,7,Full-time,High,Low,Own,2,Personal,<1 year,Fair,Bad
+37,8844,44,Part-time,Moderate,High,Other,1,Car,<1 year,Fair,Bad
+56,15818,14,Self-employed,Low,Moderate,Own,1,Home improvement,1-3 years,Poor,Bad
+27,12414,19,Self-employed,High,Moderate,Own,3,Car,<1 year,Poor,Bad
+57,8315,61,Full-time,Moderate,High,Own,2,Home improvement,3-5 years,Fair,Good
+24,12875,63,Full-time,Low,Low,Rent,4,Business,<1 year,Good,Bad
+28,19443,61,Unemployed,Low,Low,Own,1,Personal,5+ years,Fair,Bad
+52,8530,21,Self-employed,Moderate,Moderate,Rent,4,Home improvement,5+ years,Fair,Good
+64,3492,46,Full-time,Low,High,Own,4,Education,3-5 years,Excellent,Good
+28,8471,45,Self-employed,Low,Low,Rent,1,Car,5+ years,Excellent,Good
+36,16882,16,Full-time,Low,Low,Own,3,Business,5+ years,Poor,Bad
+71,4743,41,Unemployed,Moderate,Low,Rent,4,Business,<1 year,Fair,Bad
+75,19008,39,Unemployed,Moderate,High,Rent,2,Car,1-3 years,Good,Bad
+52,11971,30,Full-time,Moderate,Low,Rent,1,Business,5+ years,Good,Good
+44,12230,55,Full-time,Low,Moderate,Own,4,Education,1-3 years,Fair,Bad
+38,6682,50,Unemployed,Low,High,Own,2,Education,3-5 years,Good,Good
+53,18448,40,Full-time,Moderate,Low,Rent,1,Car,5+ years,Poor,Bad
+52,1203,53,Self-employed,Moderate,Moderate,Own,4,Education,5+ years,Fair,Good
+35,6324,55,Full-time,Moderate,Moderate,Own,3,Education,1-3 years,Good,Good
+20,8658,42,Full-time,Low,High,Rent,1,Car,1-3 years,Good,Bad
+27,9806,22,Unemployed,Low,Low,Own,2,Business,<1 year,Good,Bad
+73,9745,55,Full-time,Low,Moderate,Rent,1,Education,1-3 years,Poor,Bad
+42,3384,52,Full-time,Moderate,Low,Rent,4,Car,1-3 years,Fair,Bad
+46,4899,70,Self-employed,Moderate,Moderate,Own,1,Business,1-3 years,Poor,Bad
+45,2357,14,Full-time,High,High,Rent,4,Car,1-3 years,Fair,Good
+63,11662,32,Full-time,Moderate,Low,Own,3,Personal,5+ years,Poor,Bad
+22,7341,66,Part-time,Moderate,Low,Other,3,Business,5+ years,Good,Good
+23,11532,38,Part-time,Moderate,High,Own,4,Personal,3-5 years,Good,Good
+34,11999,68,Full-time,Low,Low,Own,4,Personal,<1 year,Good,Bad
+46,14189,4,Full-time,Moderate,Low,Own,1,Personal,1-3 years,Fair,Good
+57,11167,6,Full-time,Moderate,Moderate,Other,1,Business,3-5 years,Poor,Good
+46,13134,58,Self-employed,Moderate,Low,Rent,1,Business,<1 year,Good,Good
+44,11949,28,Self-employed,Low,Low,Rent,3,Home improvement,1-3 years,Poor,Bad
+72,13222,39,Self-employed,High,Moderate,Own,3,Car,3-5 years,Excellent,Good
+28,12524,33,Part-time,High,Low,Rent,1,Personal,5+ years,Poor,Bad
+51,6666,31,Full-time,Low,Moderate,Rent,1,Education,5+ years,Good,Good
+49,5302,67,Self-employed,Moderate,Moderate,Rent,3,Car,1-3 years,Excellent,Good
+45,15854,10,Full-time,High,Moderate,Own,3,Education,1-3 years,Good,Good
+65,7182,56,Unemployed,Low,Low,Rent,2,Education,1-3 years,Good,Bad
+34,11208,64,Self-employed,High,High,Rent,4,Car,3-5 years,Good,Good
+73,4340,48,Full-time,Moderate,Low,Rent,4,Home improvement,1-3 years,Poor,Bad
+37,8912,30,Full-time,High,Moderate,Rent,4,Car,1-3 years,Good,Good
+50,10828,14,Self-employed,High,Low,Own,2,Personal,<1 year,Excellent,Good
+48,12707,50,Full-time,Low,High,Rent,4,Business,1-3 years,Excellent,Bad
+67,10764,35,Full-time,Moderate,Low,Own,3,Home improvement,<1 year,Fair,Bad
+44,7532,14,Full-time,Moderate,Low,Own,3,Education,3-5 years,Fair,Good
+35,19254,28,Full-time,Low,Moderate,Rent,2,Car,5+ years,Good,Good
+20,10498,69,Unemployed,Moderate,Low,Own,4,Car,5+ years,Good,Bad
+39,16261,22,Full-time,High,Low,Own,3,Home improvement,1-3 years,Fair,Bad
+66,14865,16,Self-employed,Low,Moderate,Own,1,Home improvement,5+ years,Fair,Bad
+19,11387,50,Full-time,Moderate,High,Rent,4,Education,5+ years,Fair,Bad
+70,17784,17,Full-time,High,Low,Rent,1,Education,1-3 years,Fair,Bad
+49,3001,66,Self-employed,Moderate,High,Other,3,Personal,5+ years,Fair,Good
+26,18460,62,Unemployed,Moderate,High,Own,3,Personal,1-3 years,Poor,Bad
+36,17079,70,Full-time,High,High,Other,3,Business,5+ years,Poor,Bad
+50,10320,66,Full-time,Moderate,Moderate,Other,1,Education,1-3 years,Excellent,Good
+36,14801,20,Full-time,Low,Moderate,Rent,2,Education,1-3 years,Poor,Bad
+25,10645,18,Part-time,Low,Moderate,Own,4,Business,<1 year,Poor,Bad
+56,5740,27,Full-time,High,Moderate,Own,1,Business,5+ years,Fair,Good
+57,16097,35,Full-time,Low,High,Own,3,Car,1-3 years,Fair,Bad
+25,5295,63,Full-time,Moderate,Low,Rent,4,Car,5+ years,Excellent,Good
+35,6631,53,Unemployed,Low,Low,Rent,4,Business,<1 year,Excellent,Bad
+32,10626,47,Full-time,Moderate,Low,Own,3,Home improvement,3-5 years,Fair,Good
+56,16828,63,Full-time,High,High,Own,2,Car,1-3 years,Fair,Good
+60,7986,47,Part-time,Moderate,Moderate,Own,3,Business,1-3 years,Fair,Good
+60,10135,29,Part-time,High,Moderate,Rent,2,Car,<1 year,Poor,Bad
+72,1312,32,Part-time,Low,High,Rent,3,Education,<1 year,Fair,Bad
+62,2759,39,Full-time,Moderate,High,Other,3,Home improvement,1-3 years,Poor,Good
+37,1590,10,Unemployed,High,Low,Own,3,Education,1-3 years,Poor,Bad
+25,1905,54,Self-employed,Moderate,High,Own,1,Education,5+ years,Good,Good
+54,17436,48,Full-time,Low,High,Own,4,Personal,1-3 years,Poor,Bad
+71,16918,53,Full-time,High,Low,Rent,3,Car,<1 year,Poor,Bad
+74,16526,40,Self-employed,Moderate,Moderate,Own,4,Car,1-3 years,Good,Good
+32,1583,57,Unemployed,Moderate,Low,Own,3,Personal,3-5 years,Fair,Bad
+32,2014,68,Full-time,High,Moderate,Own,4,Business,1-3 years,Poor,Bad
+21,5971,42,Self-employed,Low,Moderate,Other,4,Car,5+ years,Poor,Bad
+27,11523,34,Full-time,Low,Low,Other,4,Business,1-3 years,Fair,Bad
+50,7015,11,Full-time,Low,Low,Own,3,Business,3-5 years,Fair,Bad
+50,10007,56,Full-time,Moderate,Low,Own,3,Education,<1 year,Good,Good
+40,3873,65,Unemployed,Low,Low,Own,1,Business,<1 year,Excellent,Bad
+36,14750,51,Full-time,Moderate,Moderate,Own,2,Home improvement,5+ years,Fair,Good
+66,6620,62,Self-employed,Low,Low,Own,2,Education,1-3 years,Fair,Bad
+45,1797,62,Self-employed,Moderate,Low,Own,4,Personal,1-3 years,Good,Good
+65,14982,58,Unemployed,Low,Moderate,Own,3,Business,3-5 years,Good,Bad
+73,18104,38,Full-time,Moderate,Moderate,Own,2,Personal,<1 year,Fair,Bad
+37,786,10,Full-time,Moderate,Moderate,Own,1,Car,3-5 years,Poor,Good
+30,9015,4,Self-employed,Moderate,High,Rent,3,Education,1-3 years,Fair,Good
+73,16629,17,Unemployed,Moderate,Low,Own,2,Home improvement,<1 year,Good,Bad
+55,14270,33,Self-employed,Moderate,High,Own,1,Personal,1-3 years,Poor,Good
+35,17202,54,Self-employed,High,Low,Rent,2,Education,1-3 years,Fair,Bad
+54,8596,34,Unemployed,Moderate,Moderate,Own,4,Personal,<1 year,Fair,Bad
+48,7759,5,Unemployed,Low,High,Own,1,Car,3-5 years,Fair,Bad
+70,14328,18,Self-employed,High,High,Rent,2,Business,3-5 years,Fair,Bad
+33,3495,70,Part-time,Moderate,Moderate,Own,3,Education,1-3 years,Good,Good
+75,5168,71,Full-time,Low,Moderate,Own,1,Business,5+ years,Good,Good
+72,12216,29,Self-employed,Moderate,Low,Own,1,Personal,3-5 years,Fair,Good
+29,13534,58,Full-time,Low,Moderate,Rent,4,Home improvement,5+ years,Poor,Bad
+28,2833,52,Full-time,Low,Moderate,Own,3,Home improvement,<1 year,Good,Good
+49,10412,67,Full-time,Moderate,High,Rent,1,Education,5+ years,Fair,Good
+21,7615,64,Unemployed,Low,Moderate,Own,1,Personal,1-3 years,Poor,Bad
+36,10284,46,Self-employed,High,Low,Rent,2,Business,3-5 years,Fair,Bad
+43,19189,30,Full-time,High,Moderate,Own,3,Home improvement,5+ years,Good,Good
+74,1993,46,Part-time,Moderate,Low,Own,3,Home improvement,1-3 years,Good,Good
+75,19911,25,Full-time,Moderate,Low,Own,1,Home improvement,1-3 years,Excellent,Good
+27,9266,27,Self-employed,Moderate,Low,Own,3,Home improvement,<1 year,Good,Good
+69,15556,45,Unemployed,High,Moderate,Own,4,Business,3-5 years,Fair,Bad
+24,8777,42,Self-employed,Moderate,Low,Own,1,Home improvement,5+ years,Fair,Good
+61,6563,43,Full-time,Low,Low,Rent,1,Personal,1-3 years,Fair,Bad
+67,15526,30,Self-employed,Moderate,Low,Other,4,Education,<1 year,Good,Bad
+69,13909,31,Self-employed,Moderate,High,Own,3,Business,1-3 years,Good,Good
+31,3309,4,Self-employed,Low,Moderate,Other,4,Car,1-3 years,Fair,Good
+69,14255,44,Self-employed,Moderate,Low,Other,2,Education,5+ years,Excellent,Good
+25,15185,43,Part-time,Low,Low,Other,2,Home improvement,<1 year,Fair,Bad
+48,8062,67,Full-time,High,Moderate,Own,1,Home improvement,1-3 years,Poor,Good
+45,18550,38,Full-time,Low,Low,Own,1,Education,3-5 years,Fair,Bad
+37,12997,35,Full-time,Low,Moderate,Rent,2,Business,<1 year,Excellent,Good
+20,7005,8,Self-employed,Low,Moderate,Own,1,Personal,5+ years,Excellent,Good
+63,709,17,Self-employed,Low,High,Own,4,Car,5+ years,Good,Good
+38,13661,26,Full-time,Low,Low,Own,3,Car,1-3 years,Excellent,Good
+56,4576,29,Full-time,Low,Moderate,Own,4,Education,3-5 years,Excellent,Good
+42,15252,28,Full-time,Low,Low,Rent,3,Home improvement,5+ years,Good,Good
+40,10739,30,Full-time,Low,High,Rent,2,Education,3-5 years,Good,Good
+69,9601,56,Full-time,Moderate,High,Own,3,Personal,<1 year,Fair,Bad
+24,3693,12,Full-time,Moderate,Moderate,Own,1,Personal,<1 year,Good,Good
+60,14374,26,Unemployed,Moderate,Moderate,Rent,4,Business,1-3 years,Good,Bad
+61,3735,15,Unemployed,Moderate,Low,Rent,3,Education,<1 year,Good,Bad
+40,8646,24,Full-time,Low,High,Own,1,Car,1-3 years,Fair,Bad
+33,16807,50,Full-time,Low,Moderate,Own,3,Personal,3-5 years,Good,Bad
+19,18447,7,Self-employed,Low,Low,Rent,3,Personal,3-5 years,Excellent,Bad
+72,19788,27,Full-time,High,Moderate,Rent,1,Business,<1 year,Fair,Bad
+73,19181,5,Unemployed,High,Moderate,Own,1,Business,<1 year,Excellent,Bad
+32,11341,68,Part-time,High,High,Rent,4,Home improvement,<1 year,Fair,Bad
+20,4409,53,Part-time,Moderate,Moderate,Own,2,Home improvement,1-3 years,Fair,Bad
+25,16861,20,Self-employed,Moderate,Moderate,Own,3,Car,5+ years,Poor,Good
+22,16131,17,Part-time,Low,Moderate,Rent,1,Home improvement,1-3 years,Good,Good
+66,19811,10,Full-time,High,Low,Own,3,Personal,1-3 years,Good,Good
+69,13193,36,Self-employed,High,Low,Rent,1,Home improvement,3-5 years,Fair,Bad
+27,3261,55,Self-employed,High,Low,Rent,2,Business,<1 year,Good,Good
+61,10306,43,Part-time,High,High,Own,3,Business,<1 year,Fair,Bad
+29,9240,63,Unemployed,Moderate,Moderate,Own,2,Education,<1 year,Fair,Bad
+39,16937,27,Part-time,High,Moderate,Own,3,Home improvement,3-5 years,Excellent,Good
+53,8155,22,Unemployed,High,Low,Rent,1,Education,1-3 years,Good,Bad
+60,6907,36,Part-time,Low,Low,Rent,2,Education,3-5 years,Good,Good
+68,2060,17,Full-time,High,Moderate,Own,4,Education,3-5 years,Good,Good
+21,16791,70,Self-employed,Low,Low,Own,2,Education,1-3 years,Excellent,Bad
+30,15228,16,Full-time,High,Low,Other,1,Education,5+ years,Fair,Good
+34,1303,36,Full-time,High,Moderate,Rent,4,Car,5+ years,Fair,Good
+36,8958,39,Part-time,Low,Low,Own,4,Home improvement,<1 year,Poor,Bad
+75,9854,7,Full-time,Moderate,Low,Own,3,Business,5+ years,Good,Good
+63,9651,35,Full-time,Low,Moderate,Own,4,Personal,<1 year,Good,Bad
+37,18419,34,Self-employed,High,High,Rent,4,Car,<1 year,Good,Bad
+74,3438,21,Self-employed,High,Low,Own,3,Home improvement,3-5 years,Fair,Bad
+47,6473,12,Full-time,Moderate,Moderate,Rent,3,Car,<1 year,Poor,Bad
+47,4028,7,Unemployed,High,High,Own,1,Business,1-3 years,Good,Good
+43,5259,4,Part-time,Low,Moderate,Own,3,Business,<1 year,Excellent,Good
+27,18188,36,Full-time,Low,Moderate,Other,2,Business,1-3 years,Fair,Bad
+72,18844,10,Self-employed,Moderate,Moderate,Own,4,Home improvement,5+ years,Fair,Good
+19,1370,69,Full-time,Low,Moderate,Own,2,Personal,5+ years,Fair,Good
+28,12825,20,Full-time,Moderate,Moderate,Own,4,Education,<1 year,Fair,Bad
+32,5040,48,Full-time,Low,Moderate,Own,3,Personal,3-5 years,Fair,Bad
+34,4254,49,Part-time,Moderate,Low,Other,3,Car,1-3 years,Fair,Bad
+26,6195,37,Full-time,Moderate,Low,Rent,4,Education,1-3 years,Good,Good
+20,4290,64,Full-time,High,Moderate,Other,2,Education,3-5 years,Fair,Good
+57,10058,11,Full-time,Low,Low,Own,2,Personal,5+ years,Fair,Bad
+74,19914,19,Full-time,High,Moderate,Own,2,Car,1-3 years,Poor,Bad
+25,11935,21,Part-time,Moderate,Moderate,Own,4,Education,<1 year,Excellent,Bad
+35,14603,13,Full-time,Moderate,High,Own,4,Business,5+ years,Fair,Good
+47,10119,24,Part-time,Moderate,Low,Rent,1,Personal,5+ years,Fair,Bad
+71,771,25,Self-employed,Moderate,Moderate,Own,2,Business,1-3 years,Poor,Bad
+58,2140,56,Part-time,Low,Moderate,Rent,2,Personal,3-5 years,Good,Good
+62,5743,24,Unemployed,Moderate,Low,Rent,3,Home improvement,5+ years,Excellent,Good
+52,5251,63,Full-time,Low,Low,Own,1,Home improvement,3-5 years,Poor,Bad
+42,16891,56,Full-time,Moderate,Low,Rent,3,Home improvement,1-3 years,Fair,Bad
+30,16949,65,Full-time,Moderate,Low,Rent,3,Car,5+ years,Fair,Bad
+68,17155,11,Full-time,Moderate,Low,Own,1,Business,5+ years,Good,Good
+64,12932,70,Self-employed,High,Moderate,Rent,1,Business,3-5 years,Excellent,Good
+20,11345,45,Full-time,Low,Moderate,Own,3,Education,<1 year,Fair,Bad
+59,13158,70,Full-time,High,Low,Rent,2,Car,1-3 years,Fair,Bad
+23,8432,28,Full-time,High,Low,Own,4,Car,3-5 years,Good,Good
+61,13568,68,Unemployed,High,Low,Own,4,Home improvement,1-3 years,Good,Bad
+66,15991,44,Full-time,High,Moderate,Rent,4,Home improvement,3-5 years,Fair,Bad
+26,15376,8,Part-time,Low,Low,Own,3,Education,3-5 years,Fair,Bad
+43,12469,31,Full-time,Moderate,Moderate,Other,4,Home improvement,<1 year,Fair,Bad
+26,1633,13,Unemployed,Low,Low,Own,1,Home improvement,3-5 years,Good,Good
+51,14636,68,Self-employed,High,Low,Rent,2,Personal,3-5 years,Good,Bad
+71,7648,24,Full-time,Moderate,High,Own,1,Personal,<1 year,Good,Good
+23,15001,19,Self-employed,Low,Low,Own,3,Personal,3-5 years,Good,Bad
+41,11020,41,Full-time,High,Low,Rent,3,Car,3-5 years,Fair,Bad
+74,17683,32,Unemployed,Low,Low,Own,2,Home improvement,<1 year,Fair,Bad
+36,7099,10,Self-employed,Moderate,High,Rent,2,Education,3-5 years,Poor,Bad
+26,18662,59,Full-time,Moderate,Moderate,Own,3,Business,1-3 years,Excellent,Bad
+46,16967,61,Full-time,Low,Moderate,Rent,1,Home improvement,1-3 years,Good,Bad
+47,6956,54,Full-time,Moderate,High,Rent,3,Home improvement,3-5 years,Fair,Bad
+56,9910,45,Full-time,High,Low,Other,3,Business,<1 year,Poor,Bad
+36,10861,31,Self-employed,Low,High,Own,1,Personal,<1 year,Good,Good
+73,15488,40,Full-time,Moderate,Low,Own,1,Car,1-3 years,Good,Good
+48,13938,39,Full-time,Low,Moderate,Other,2,Car,5+ years,Good,Good
+35,17114,15,Full-time,Moderate,Moderate,Own,3,Car,<1 year,Fair,Bad
+73,7712,9,Full-time,Low,Low,Rent,2,Personal,5+ years,Excellent,Good
+71,10343,21,Self-employed,High,High,Rent,2,Business,<1 year,Good,Good
+47,8901,34,Full-time,High,Low,Own,3,Business,1-3 years,Good,Good
+20,18236,14,Full-time,Low,High,Rent,1,Home improvement,1-3 years,Good,Bad
+53,6447,11,Self-employed,Moderate,Low,Other,3,Business,1-3 years,Excellent,Good
+50,11948,61,Full-time,Moderate,Moderate,Rent,1,Business,<1 year,Excellent,Good
+27,2843,29,Full-time,Moderate,High,Rent,1,Car,5+ years,Good,Good
+55,17080,43,Full-time,Moderate,Low,Rent,1,Car,1-3 years,Fair,Good
+66,7992,39,Part-time,Low,High,Rent,2,Personal,5+ years,Fair,Bad
+25,7141,53,Full-time,Low,Moderate,Rent,1,Business,3-5 years,Good,Good
+60,11866,54,Part-time,High,Moderate,Own,4,Car,3-5 years,Good,Bad
+26,10226,24,Part-time,Moderate,Low,Rent,2,Education,1-3 years,Poor,Bad
+61,17035,61,Full-time,High,Moderate,Own,4,Education,3-5 years,Fair,Bad
+42,10862,29,Full-time,Moderate,Moderate,Other,4,Education,5+ years,Excellent,Good
+19,10581,60,Self-employed,High,Moderate,Own,4,Education,5+ years,Excellent,Good
+74,2547,31,Part-time,Low,Low,Own,4,Home improvement,5+ years,Excellent,Good
+28,927,11,Unemployed,Low,Low,Rent,1,Car,<1 year,Fair,Bad
+52,8271,55,Self-employed,High,High,Rent,2,Education,3-5 years,Good,Good
+29,19965,6,Part-time,High,Low,Rent,3,Business,1-3 years,Good,Good
+72,18388,56,Part-time,Low,Moderate,Other,3,Business,5+ years,Fair,Bad
+61,12765,6,Full-time,Moderate,High,Own,1,Personal,5+ years,Fair,Good
+64,12801,18,Full-time,Moderate,Low,Rent,3,Personal,5+ years,Excellent,Good
+43,8134,45,Self-employed,Moderate,Low,Own,4,Education,<1 year,Poor,Bad
+45,3961,68,Full-time,Low,Moderate,Own,4,Business,1-3 years,Good,Good
+55,666,31,Full-time,High,Low,Own,2,Car,3-5 years,Good,Good
+63,7107,12,Part-time,Low,Moderate,Own,1,Home improvement,3-5 years,Good,Good
+67,6671,19,Full-time,Moderate,Moderate,Own,2,Car,1-3 years,Fair,Good
+20,4236,64,Full-time,Low,Moderate,Own,2,Car,<1 year,Good,Good
+56,5553,53,Part-time,Low,Low,Own,2,Home improvement,<1 year,Fair,Bad
+25,984,10,Part-time,Moderate,Moderate,Rent,2,Car,3-5 years,Good,Good
+35,12355,30,Full-time,Moderate,Moderate,Rent,2,Business,1-3 years,Fair,Bad
+66,18585,21,Part-time,Moderate,Low,Other,1,Car,1-3 years,Good,Bad
+33,13970,16,Full-time,Low,Moderate,Own,2,Home improvement,5+ years,Good,Good
+64,9240,61,Full-time,High,High,Rent,2,Home improvement,<1 year,Fair,Bad
+45,8695,46,Unemployed,Moderate,Moderate,Own,1,Business,5+ years,Fair,Good
+32,6496,16,Full-time,High,Moderate,Rent,4,Personal,1-3 years,Good,Good
+38,3276,48,Full-time,Low,Low,Own,3,Business,5+ years,Poor,Bad
+49,12170,32,Full-time,Moderate,Low,Rent,4,Car,5+ years,Fair,Bad
+62,11547,8,Self-employed,Moderate,Low,Own,3,Car,3-5 years,Fair,Good
+53,642,34,Full-time,Moderate,Low,Own,1,Education,1-3 years,Excellent,Good
+72,8602,16,Self-employed,Low,High,Rent,4,Education,<1 year,Good,Good
+68,5921,20,Part-time,Low,Low,Rent,2,Education,<1 year,Fair,Bad
+61,3820,63,Full-time,Moderate,High,Own,3,Education,5+ years,Excellent,Good
+53,14209,52,Part-time,Low,Low,Rent,2,Business,<1 year,Fair,Bad
+35,10753,13,Full-time,Moderate,Low,Rent,2,Car,1-3 years,Fair,Bad
+42,12858,61,Full-time,Low,Moderate,Own,2,Home improvement,1-3 years,Fair,Bad
+25,14412,43,Part-time,Low,Low,Rent,2,Education,3-5 years,Fair,Bad
+40,19645,63,Full-time,Moderate,High,Rent,3,Home improvement,5+ years,Fair,Bad
+71,16153,54,Full-time,Moderate,High,Rent,3,Business,3-5 years,Good,Good
+43,12596,27,Part-time,Moderate,High,Own,1,Personal,5+ years,Poor,Good
+25,17640,40,Part-time,Moderate,Low,Rent,1,Business,3-5 years,Good,Good
+56,9811,40,Full-time,High,Moderate,Rent,4,Education,1-3 years,Fair,Bad
+73,19702,52,Full-time,Moderate,Low,Rent,3,Business,<1 year,Fair,Bad
+68,15347,20,Full-time,Moderate,High,Rent,4,Home improvement,<1 year,Fair,Bad
+34,13192,26,Part-time,High,Moderate,Rent,3,Business,1-3 years,Good,Good
+44,18114,20,Full-time,Moderate,Low,Rent,3,Business,<1 year,Good,Bad
+49,10544,24,Self-employed,High,Low,Rent,4,Business,1-3 years,Fair,Bad
+33,14553,14,Full-time,High,Low,Rent,3,Education,1-3 years,Fair,Bad
+34,6052,6,Full-time,Low,Low,Own,2,Education,1-3 years,Fair,Good
+32,19282,67,Self-employed,Moderate,High,Rent,3,Personal,5+ years,Good,Good
+75,12655,9,Self-employed,Moderate,High,Rent,1,Home improvement,5+ years,Fair,Good
+61,15749,64,Full-time,High,High,Other,2,Car,3-5 years,Good,Good
+66,9484,4,Self-employed,Moderate,Low,Other,3,Personal,<1 year,Fair,Bad
+65,17402,56,Self-employed,Low,Moderate,Own,1,Home improvement,1-3 years,Fair,Bad
+73,1946,26,Full-time,Moderate,Low,Rent,3,Car,3-5 years,Good,Good
+25,2725,39,Full-time,Low,Moderate,Rent,3,Home improvement,3-5 years,Fair,Bad
+69,10388,23,Unemployed,High,Low,Rent,2,Business,1-3 years,Poor,Bad
+22,14782,37,Unemployed,Moderate,Low,Rent,1,Personal,1-3 years,Excellent,Bad
+46,16279,34,Full-time,Moderate,Moderate,Rent,3,Business,1-3 years,Fair,Bad
+52,9081,40,Full-time,High,Low,Own,4,Business,3-5 years,Fair,Bad
+39,13168,30,Full-time,Moderate,Moderate,Rent,3,Education,<1 year,Fair,Bad
+27,11285,40,Full-time,Moderate,Moderate,Own,2,Education,3-5 years,Good,Good
+29,19249,60,Full-time,High,Low,Rent,3,Home improvement,<1 year,Good,Good
+66,13254,33,Self-employed,High,High,Rent,2,Personal,3-5 years,Poor,Bad
+37,8628,28,Unemployed,High,Moderate,Own,2,Personal,5+ years,Excellent,Good
+36,19411,12,Part-time,Low,High,Own,2,Home improvement,3-5 years,Good,Good
+71,2591,28,Full-time,Moderate,Moderate,Rent,1,Home improvement,1-3 years,Excellent,Good
+27,19699,12,Self-employed,Low,Moderate,Own,4,Business,5+ years,Good,Good
+71,3503,16,Self-employed,High,Moderate,Rent,3,Education,3-5 years,Excellent,Good
+71,6120,68,Self-employed,Moderate,High,Rent,1,Home improvement,1-3 years,Good,Good
+53,16518,10,Self-employed,Moderate,Moderate,Own,4,Education,<1 year,Fair,Bad
+28,14808,36,Full-time,Low,Low,Rent,1,Education,<1 year,Fair,Bad
+27,19421,60,Full-time,Moderate,Low,Own,3,Personal,<1 year,Good,Bad
+35,15124,68,Part-time,Moderate,Moderate,Own,1,Business,<1 year,Fair,Bad
+51,12921,13,Full-time,Low,Low,Rent,2,Education,3-5 years,Good,Bad
+27,7256,15,Self-employed,Low,Low,Rent,3,Personal,3-5 years,Poor,Bad
+44,591,29,Full-time,High,Low,Rent,4,Personal,5+ years,Good,Good
+25,2915,41,Full-time,High,Moderate,Other,4,Education,3-5 years,Fair,Good
+49,6306,69,Full-time,Low,Low,Own,4,Business,5+ years,Excellent,Good
+20,1298,18,Part-time,Low,Moderate,Rent,1,Business,3-5 years,Fair,Good
+59,10409,15,Part-time,High,High,Rent,1,Home improvement,1-3 years,Poor,Bad
+22,15658,21,Unemployed,Moderate,High,Own,4,Personal,3-5 years,Good,Bad
+30,19283,63,Self-employed,Moderate,Low,Rent,4,Business,1-3 years,Good,Good
+28,10049,6,Full-time,Low,Moderate,Own,2,Home improvement,1-3 years,Good,Good
+66,17562,29,Self-employed,Low,Moderate,Own,1,Business,1-3 years,Excellent,Good
+22,19718,12,Full-time,Low,Moderate,Own,3,Personal,3-5 years,Fair,Bad
+43,17266,14,Part-time,Moderate,Moderate,Rent,1,Business,1-3 years,Good,Good
+52,9566,66,Part-time,Low,Low,Rent,1,Education,3-5 years,Fair,Bad
+48,6842,4,Self-employed,Low,High,Rent,4,Business,5+ years,Good,Good
+57,19569,25,Part-time,Moderate,Low,Own,2,Personal,1-3 years,Fair,Good
+64,5217,66,Self-employed,High,High,Own,1,Home improvement,1-3 years,Poor,Bad
+41,8525,45,Part-time,High,Moderate,Rent,3,Car,1-3 years,Good,Good
+66,1943,8,Full-time,Moderate,Low,Own,2,Car,5+ years,Good,Good
+37,15976,35,Self-employed,Moderate,Moderate,Own,3,Business,<1 year,Fair,Good
+75,13171,70,Part-time,Moderate,Low,Rent,4,Personal,5+ years,Excellent,Bad
+47,2153,31,Part-time,Moderate,Moderate,Rent,1,Business,1-3 years,Good,Good
+60,4827,39,Self-employed,Moderate,Moderate,Rent,3,Business,5+ years,Fair,Good
+68,11331,40,Part-time,Moderate,Low,Own,4,Home improvement,5+ years,Good,Bad
+64,11038,48,Full-time,Moderate,Low,Own,2,Business,5+ years,Fair,Good
+67,16140,16,Full-time,High,Moderate,Own,4,Personal,5+ years,Poor,Bad
+49,5688,61,Part-time,High,Low,Own,2,Home improvement,<1 year,Good,Bad
+21,18531,71,Full-time,Low,High,Own,2,Home improvement,3-5 years,Poor,Bad
+47,9167,13,Full-time,Moderate,Moderate,Other,4,Home improvement,<1 year,Poor,Bad
+29,16540,59,Full-time,Low,Moderate,Own,3,Home improvement,1-3 years,Good,Bad
+69,5148,59,Self-employed,Moderate,Low,Own,4,Car,<1 year,Poor,Bad
+32,1220,54,Part-time,Low,Moderate,Own,4,Business,3-5 years,Good,Good
+31,1573,29,Unemployed,Low,High,Own,3,Car,3-5 years,Good,Good
+33,7767,35,Full-time,High,Low,Own,1,Business,3-5 years,Fair,Good
+55,19086,61,Self-employed,Moderate,Low,Other,2,Car,<1 year,Good,Bad
+51,1449,14,Unemployed,High,Low,Own,4,Business,1-3 years,Poor,Bad
+73,7695,60,Part-time,Low,Low,Own,3,Education,3-5 years,Good,Bad
+42,2631,66,Full-time,Low,Moderate,Own,2,Car,5+ years,Poor,Bad
+35,18665,50,Full-time,Moderate,Moderate,Own,2,Car,5+ years,Excellent,Good
+21,13668,27,Unemployed,Low,Moderate,Own,4,Business,<1 year,Fair,Bad
+19,15372,42,Full-time,Low,Low,Own,1,Car,1-3 years,Good,Good
+40,14408,7,Full-time,High,Low,Own,1,Personal,<1 year,Poor,Bad
+71,13312,67,Full-time,Low,Low,Other,4,Home improvement,5+ years,Fair,Bad
+48,15587,27,Part-time,Low,High,Rent,2,Home improvement,<1 year,Fair,Bad
+69,658,7,Part-time,Moderate,Moderate,Own,4,Car,5+ years,Good,Good
+24,17376,58,Full-time,Moderate,Low,Own,3,Home improvement,<1 year,Excellent,Good
+24,14927,48,Full-time,Moderate,High,Other,4,Home improvement,<1 year,Poor,Bad
+66,14918,46,Self-employed,Moderate,Low,Other,3,Education,5+ years,Poor,Bad
+25,8172,7,Full-time,High,Low,Own,4,Car,1-3 years,Fair,Good
+21,16116,55,Full-time,Low,Low,Own,4,Business,1-3 years,Fair,Bad
+42,7945,47,Self-employed,Moderate,High,Rent,1,Home improvement,3-5 years,Excellent,Good
+71,1454,57,Full-time,Moderate,Moderate,Other,4,Car,1-3 years,Excellent,Good
+58,18202,60,Full-time,High,Moderate,Rent,3,Car,3-5 years,Excellent,Good
+24,5073,18,Self-employed,Moderate,Low,Own,1,Education,1-3 years,Fair,Good
+66,2487,18,Part-time,Moderate,Low,Own,1,Business,1-3 years,Fair,Good
+67,12627,66,Full-time,Low,Moderate,Own,2,Business,1-3 years,Good,Good
+64,5056,40,Full-time,Low,Low,Rent,1,Business,<1 year,Fair,Bad
+70,17233,33,Unemployed,Low,High,Rent,2,Education,1-3 years,Good,Bad
+32,9153,23,Full-time,Moderate,Moderate,Own,4,Car,3-5 years,Fair,Good
+74,587,47,Part-time,Low,Moderate,Own,2,Car,<1 year,Fair,Bad
+37,19058,55,Part-time,Moderate,Moderate,Rent,1,Car,<1 year,Excellent,Good
+64,10535,4,Full-time,Low,High,Own,2,Home improvement,3-5 years,Fair,Bad
+52,5628,41,Full-time,High,Moderate,Rent,1,Home improvement,1-3 years,Excellent,Good
+63,13707,71,Full-time,High,Moderate,Own,4,Business,<1 year,Fair,Bad
+54,10846,23,Self-employed,Low,High,Rent,1,Car,3-5 years,Poor,Bad
+55,1077,23,Full-time,Low,Low,Rent,4,Business,5+ years,Fair,Bad
+54,15313,63,Part-time,Low,High,Rent,2,Personal,<1 year,Fair,Bad
+63,8326,8,Part-time,High,Low,Own,1,Education,<1 year,Good,Good
+61,14146,31,Part-time,Low,Moderate,Own,3,Business,1-3 years,Poor,Bad
+26,17964,35,Part-time,Moderate,High,Own,2,Business,3-5 years,Good,Good
+66,12406,58,Self-employed,Moderate,Moderate,Own,4,Education,<1 year,Excellent,Bad
+49,13596,12,Full-time,High,Moderate,Rent,3,Business,5+ years,Fair,Good
+37,5465,33,Part-time,Moderate,Moderate,Rent,4,Business,1-3 years,Fair,Bad
+48,5134,14,Self-employed,Moderate,Low,Rent,2,Business,<1 year,Fair,Good
+74,8592,57,Full-time,High,Low,Other,1,Home improvement,5+ years,Good,Good
+67,17129,46,Unemployed,Low,Low,Rent,1,Business,<1 year,Good,Bad
+66,10721,37,Part-time,High,Moderate,Other,2,Car,<1 year,Poor,Bad
+45,7286,30,Full-time,Low,Moderate,Rent,2,Car,5+ years,Good,Good
+63,15702,14,Full-time,Moderate,Low,Rent,4,Business,3-5 years,Fair,Bad
+40,17140,66,Part-time,High,High,Rent,2,Personal,1-3 years,Fair,Good
+58,18099,48,Self-employed,Moderate,Low,Rent,4,Car,3-5 years,Poor,Bad
+55,6329,25,Self-employed,Moderate,Moderate,Own,1,Car,3-5 years,Excellent,Good
+33,14337,32,Self-employed,Low,Moderate,Own,2,Home improvement,3-5 years,Fair,Good
+34,12011,53,Part-time,Moderate,Low,Rent,4,Business,<1 year,Fair,Bad
+22,9254,52,Unemployed,Moderate,Moderate,Own,1,Education,3-5 years,Fair,Bad
+26,8240,35,Self-employed,Moderate,Moderate,Own,2,Education,1-3 years,Good,Good
+43,2733,24,Full-time,Moderate,Low,Other,4,Home improvement,5+ years,Fair,Bad
+46,5859,48,Full-time,Moderate,High,Other,3,Business,3-5 years,Fair,Good
+28,11218,48,Full-time,Low,High,Own,4,Home improvement,<1 year,Fair,Bad
+42,17787,44,Part-time,Low,Moderate,Own,3,Education,5+ years,Good,Good
+53,17393,8,Full-time,Moderate,High,Own,4,Business,1-3 years,Fair,Good
+32,4158,36,Self-employed,Low,High,Own,4,Personal,1-3 years,Excellent,Good
+38,13746,45,Full-time,High,Low,Own,4,Education,5+ years,Fair,Bad
+39,2153,68,Full-time,Moderate,Moderate,Rent,1,Education,5+ years,Fair,Good
+47,13662,39,Self-employed,Low,Moderate,Own,3,Car,5+ years,Excellent,Good
+39,7167,27,Full-time,Moderate,Low,Other,1,Home improvement,3-5 years,Good,Good
+61,9272,41,Full-time,High,Low,Rent,1,Car,5+ years,Fair,Bad
+37,14493,16,Self-employed,Low,Low,Own,2,Education,<1 year,Good,Bad
+43,8785,10,Full-time,Low,Moderate,Other,3,Home improvement,3-5 years,Good,Good
+40,16244,50,Full-time,Low,High,Rent,2,Car,1-3 years,Fair,Bad
+29,10904,71,Unemployed,Low,Moderate,Own,4,Personal,1-3 years,Good,Bad
+58,19975,61,Part-time,High,Low,Other,2,Business,<1 year,Good,Bad
+32,12945,43,Full-time,High,Low,Other,3,Education,<1 year,Fair,Bad
+35,6279,6,Full-time,Low,Moderate,Rent,4,Business,1-3 years,Good,Good
+64,15618,71,Full-time,Moderate,Moderate,Rent,4,Home improvement,5+ years,Fair,Bad
+73,8454,34,Full-time,Low,High,Own,1,Business,3-5 years,Poor,Bad
+57,10916,23,Full-time,Moderate,High,Rent,3,Personal,1-3 years,Excellent,Good
+71,3168,64,Self-employed,High,High,Rent,1,Personal,1-3 years,Good,Good
+67,2827,54,Part-time,Moderate,High,Rent,3,Education,3-5 years,Good,Good
+46,11710,54,Full-time,Low,High,Rent,2,Home improvement,<1 year,Good,Bad
+62,4140,22,Full-time,Moderate,Moderate,Own,4,Education,3-5 years,Good,Good
+37,19952,71,Full-time,High,Low,Own,4,Personal,3-5 years,Fair,Bad
+45,17185,34,Part-time,Low,Low,Own,4,Education,<1 year,Excellent,Bad
+49,14167,40,Full-time,Low,Low,Own,4,Education,3-5 years,Good,Bad
+73,14826,55,Self-employed,Low,Low,Rent,2,Home improvement,3-5 years,Good,Good
+67,12106,48,Full-time,Moderate,Low,Rent,3,Home improvement,3-5 years,Fair,Bad
+46,1675,15,Self-employed,Moderate,High,Rent,1,Car,1-3 years,Fair,Good
+56,8151,24,Self-employed,High,Low,Rent,3,Business,3-5 years,Poor,Bad
+30,10168,28,Full-time,High,High,Rent,1,Education,5+ years,Fair,Bad
+64,18348,68,Full-time,High,Moderate,Rent,3,Home improvement,<1 year,Fair,Bad
+50,4780,52,Full-time,High,Moderate,Rent,4,Business,3-5 years,Good,Good
+49,10189,28,Self-employed,Low,Moderate,Rent,3,Personal,3-5 years,Excellent,Good
+62,7209,53,Unemployed,Moderate,Low,Own,4,Personal,1-3 years,Fair,Bad
+55,3120,54,Full-time,Low,Moderate,Own,1,Home improvement,1-3 years,Fair,Good
+23,2508,30,Self-employed,Moderate,Low,Other,4,Home improvement,5+ years,Good,Good
+35,7624,31,Full-time,High,High,Own,3,Personal,1-3 years,Fair,Good
+29,2107,64,Full-time,Moderate,Low,Own,3,Car,3-5 years,Excellent,Good
+60,1809,42,Full-time,High,Low,Rent,4,Home improvement,<1 year,Fair,Bad
+21,7341,14,Self-employed,Moderate,Moderate,Own,3,Home improvement,5+ years,Poor,Bad
+30,4438,52,Self-employed,Moderate,Moderate,Rent,2,Car,3-5 years,Fair,Good
+53,11318,44,Full-time,Moderate,Moderate,Own,3,Personal,5+ years,Excellent,Good
+58,844,38,Full-time,Low,Moderate,Rent,3,Home improvement,3-5 years,Fair,Good
+47,6385,53,Full-time,Low,Low,Own,4,Education,1-3 years,Good,Bad
+68,9338,65,Full-time,Moderate,Moderate,Rent,2,Business,1-3 years,Fair,Bad
+71,19281,26,Full-time,Low,Low,Own,3,Business,3-5 years,Fair,Bad
+26,12873,32,Self-employed,High,Low,Own,3,Personal,5+ years,Excellent,Good
+73,17674,16,Unemployed,Low,Low,Own,1,Personal,<1 year,Fair,Bad
+54,7194,48,Part-time,Low,Low,Own,1,Personal,5+ years,Poor,Bad
+55,9269,31,Full-time,High,Low,Own,1,Home improvement,5+ years,Good,Good
+24,8697,27,Full-time,Low,Moderate,Rent,3,Car,<1 year,Excellent,Good
+54,17804,51,Full-time,High,Low,Own,2,Personal,<1 year,Fair,Bad
+60,19204,31,Unemployed,Moderate,Low,Own,4,Car,3-5 years,Poor,Bad
+52,19265,35,Full-time,Low,Moderate,Rent,3,Car,5+ years,Excellent,Bad
+23,15163,33,Self-employed,Moderate,Low,Rent,1,Car,1-3 years,Good,Good
+48,10310,21,Unemployed,Moderate,Moderate,Other,1,Personal,3-5 years,Good,Good
+72,11046,12,Full-time,High,High,Own,2,Business,5+ years,Good,Good
+60,19619,60,Self-employed,High,Moderate,Own,4,Education,1-3 years,Good,Good
+26,6048,10,Unemployed,Moderate,High,Own,1,Car,<1 year,Fair,Bad
+73,7260,26,Full-time,Moderate,Low,Rent,1,Business,5+ years,Fair,Good
+73,17991,49,Part-time,Moderate,Low,Own,1,Home improvement,1-3 years,Good,Good
+28,8033,12,Self-employed,Moderate,Moderate,Rent,2,Personal,1-3 years,Good,Good
+64,5084,48,Full-time,High,Moderate,Own,4,Business,1-3 years,Excellent,Good
+42,11429,53,Self-employed,Moderate,High,Own,3,Home improvement,3-5 years,Good,Bad
+52,6844,49,Part-time,Moderate,Low,Rent,2,Personal,1-3 years,Fair,Bad
+44,17872,24,Full-time,Moderate,Moderate,Own,1,Personal,3-5 years,Good,Good
+63,18226,5,Full-time,High,Low,Rent,2,Education,3-5 years,Good,Good
+75,6467,64,Part-time,High,Low,Own,3,Personal,<1 year,Fair,Bad
+64,10826,26,Part-time,Low,Low,Own,2,Business,1-3 years,Good,Bad
+72,19687,58,Unemployed,Low,High,Own,3,Personal,<1 year,Good,Bad
+72,14975,17,Self-employed,Moderate,Low,Own,4,Car,<1 year,Poor,Bad
+24,4704,15,Full-time,Moderate,High,Other,1,Car,5+ years,Good,Good
+33,12019,56,Full-time,Moderate,Moderate,Own,2,Personal,3-5 years,Good,Good
+60,12587,67,Full-time,Low,Moderate,Own,1,Home improvement,3-5 years,Excellent,Bad
+52,13242,62,Full-time,Moderate,Moderate,Own,3,Car,5+ years,Fair,Bad
+21,987,55,Full-time,Moderate,High,Rent,2,Personal,3-5 years,Good,Good
+24,6337,20,Full-time,Moderate,Low,Rent,2,Car,5+ years,Fair,Good
