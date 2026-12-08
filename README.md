@@ -179,3 +179,10 @@ This is an educational prototype only. A real credit scoring system would requir
 - [ ] Review README and `.gitignore`
 - [ ] Commit and push repository to GitHub
 - [ ] Record internship video with synthetic-data disclaimer
+
+
+
+
+## Author
+
+*Syed Sherjil Shah* - CodeAlpha Machine Learning Intern
